@@ -1,0 +1,18 @@
+===============================
+bfimage
+===============================
+
+This package can be used to read image data using BioFormats library and the czifile.py into numpy arrays.
+It was initially created to simplify reading CZI image files from Python.
+
+The BioFormats library contains a component called CZIReader, which allows reading those datasets including the metainformation.
+
+It is mainly tested with CZI data sets, but it should also work (at least most of the functionality) for other file formats supported by BioFormats as well.
+
+Usage
+----------------
+*   Read image series, z-stacks, time series or single planes or scences
+*   Extract the experiment XML included image data for CZI images
+*   Retrieve all important meta-information.
+*   Write OME-XML Metadata to XML file.
+*   Create and write plane info table.
